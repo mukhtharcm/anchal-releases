@@ -1,9 +1,9 @@
 {
-  "version": "1.1.37",
+  "version": "1.1.38",
   "hashes": {
-    "anchal-1.1.37-linux-arm64.tar.gz": "sha256-JfzJCDFineXMuVIOAq+DVSzb8EIE7ueWwp/UNZrEo8E=",
-    "anchal-1.1.37-linux-x64.tar.gz": "sha256-Cwsk7Tm2Ds9zXzymIqDKKEhspl0A78P9ioj2GTkZCBc=",
-    "anchald-1.1.37-server-amd64.gz": "sha256-EoECrHLBsrVibI8ohVPD34ZCaqvKSGI2trVnsyXOIjU=",
-    "anchald-1.1.37-server-arm64.gz": "sha256-O2HdE79pukewmJNc4V7PJol/2WSSQ/G06TjqelM6MSY="
+    "anchal-1.1.38-linux-arm64.tar.gz": "sha256-wUUvT957+x+BJdCfuvcEQob6XJxpJ4WN+BvkCh4bBVQ=",
+    "anchal-1.1.38-linux-x64.tar.gz": "sha256-tIIBuS+ZBTLs5E4XsK8ZPfISA004NTByHrRXt+WbY3k=",
+    "anchald-1.1.38-server-amd64.gz": "sha256-XGPbDbQqM1FNRN5RyHSz57gGu4Z7VWmXlveUK1jDe+4=",
+    "anchald-1.1.38-server-arm64.gz": "sha256-NjNb44cQy7hUX1Ne3FqZqOR6IWxAP3KagyOlAQcT5F0="
   }
 }
